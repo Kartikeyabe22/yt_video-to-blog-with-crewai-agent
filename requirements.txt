@@ -1,0 +1,13 @@
+crewai
+crewai_tools
+python-dotenv
+
+# LLM + embeddings
+langchain-huggingface
+langchain_community
+sentence-transformers
+torch
+
+# YouTube transcript support
+youtube-transcript-api
+pytube
